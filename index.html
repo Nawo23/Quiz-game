@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="grid-pattern"></div>
+    </div>
+
+    <main class="quiz-container">
+        <!-- Start Screen -->
+        <section class="screen start-screen active" id="start-screen">
+            <div class="logo-container">
+                <span class="logo-icon">?</span>
+            </div>
+            <h1 class="title">Quiz Master</h1>
+            <p class="subtitle">Test your knowledge with 10 challenging questions</p>
+            <button class="btn btn-primary" id="start-btn">
+                <span class="btn-text">Start Quiz</span>
+                <span class="btn-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </span>
+            </button>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section class="screen quiz-screen" id="quiz-screen">
+            <header class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-info">
+                        <span class="question-counter" id="question-counter">Question 1/10</span>
+                        <span class="score-display" id="score-display">Score: 0</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="question-card">
+                <h2 class="question-text" id="question-text">Loading question...</h2>
+                <div class="answers-grid" id="answers-grid">
+                    <!-- Answers will be injected here -->
+                </div>
+            </div>
+
+            <div class="feedback-bar" id="feedback-bar">
+                <span class="feedback-text" id="feedback-text"></span>
+            </div>
+
+            <button class="btn btn-secondary hidden" id="next-btn">
+                <span class="btn-text">Next Question</span>
+                <span class="btn-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </span>
+            </button>
+        </section>
+
+        <!-- End Screen -->
+        <section class="screen end-screen" id="end-screen">
+            <div class="result-icon" id="result-icon">
+                <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+                    <path d="M4 22h16"/>
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+                </svg>
+            </div>
+            <h2 class="result-title" id="result-title">Quiz Complete!</h2>
+            <div class="result-score-container">
+                <span class="result-score" id="result-score">0</span>
+                <span class="result-total">/ 10</span>
+            </div>
+            <p class="result-message" id="result-message">Great effort!</p>
+            <button class="btn btn-primary" id="restart-btn">
+                <span class="btn-text">Play Again</span>
+                <span class="btn-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                        <path d="M3 3v5h5"/>
+                    </svg>
+                </span>
+            </button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
